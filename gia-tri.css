@@ -1,0 +1,65 @@
+/* Cấu hình chung */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Chia bố cục Flexbox */
+.item {
+    display: flex;
+    align-items: center; /* Căn giữa chữ và hình theo chiều dọc */
+    justify-content: space-between;
+    margin-bottom: 40px;
+    gap: 30px; /* Khoảng cách giữa chữ và hình */
+}
+
+/* Đổi thứ tự nếu muốn (ví dụ: mục chẵn hình bên trái) - optional */
+/* .item:nth-child(even) { flex-direction: row-reverse; } */
+
+.text-content {
+    flex: 1; /* Chiếm toàn bộ không gian bên trái */
+}
+
+.text-content h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.4rem;
+    color: #ffcc00;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.text-content p {
+    margin: 0;
+    color: #ffffff;
+}
+
+/* Phần hình ảnh */
+.image-box {
+    flex: 0 0 180px; /* Độ rộng cố định của ảnh */
+}
+
+.image-box img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    object-fit: cover;
+}
+.main-container {
+    max-width: 800px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(20px);
+    border-radius: 30px;
+    display: flex;
+    flex-wrap: wrap; /* Tự xuống dòng trên điện thoại */
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    margin: 0  auto;
+    padding: 40px;
+}
+        
